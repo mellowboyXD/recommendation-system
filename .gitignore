@@ -1,0 +1,36 @@
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# https://maven.apache.org/wrapper/#usage-without-binary-jar
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse m2e generated files
+.project
+.classpath
+
+# JDT-specific (Eclipse Java Development Tools)
+.factorypath
+
+# Maven SCM 
+.svn/
+.cvs/
+.git/
+.hg/
+.p4/
+.bzr/
+.arch/
+
+# Intellij
+.idea/
+
+# VS Code
+.vscode/
+
+.settings/
+
